@@ -1,0 +1,19 @@
+{
+  "intents": [
+    {
+      "tag": "saluto",
+      "patterns": ["Ciao", "Ehi", "Buongiorno", "C'è qualcuno?", "Salve"],
+      "responses": ["Ciao! Come posso aiutarti oggi?", "Ehi! Dimmi tutto.", "Ciao, piacere di sentirti!"]
+    },
+    {
+      "tag": "congedo",
+      "patterns": ["Arrivederci", "Ciao ciao", "Grazie e ciao", "A presto", "Ci vediamo"],
+      "responses": ["Buona giornata! A presto.", "Ciao! Torna quando vuoi.", "Arrivederci!"]
+    },
+    {
+      "tag": "funzioni",
+      "patterns": ["Cosa sai fare?", "Qual è il tuo scopo?", "Come puoi aiutarmi?", "Funzioni"],
+      "responses": ["Posso rispondere a domande su argomenti predefiniti!", "Sono un chatbot specializzato nel rispondere a comandi specifici."]
+    }
+  ]
+}
